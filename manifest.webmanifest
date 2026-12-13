@@ -1,0 +1,10 @@
+{
+  "name": "Punto HN — Recolección de Puntos de Referencia",
+  "short_name": "Punto HN",
+  "description": "Levantamiento de pulperías, mercaditos y comercios en los 298 municipios de Honduras",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f4c81",
+  "theme_color": "#0f4c81",
+  "lang": "es-HN"
+}
